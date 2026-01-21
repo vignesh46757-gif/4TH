@@ -1,1 +1,3 @@
-# 4TH
+#include<stdio.h>
+void main(){
+}
